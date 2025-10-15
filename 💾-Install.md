@@ -1,5 +1,3 @@
-## 💾 Install
-
 <details>
 <summary><strong>🐳 Docker</strong></summary>
 
