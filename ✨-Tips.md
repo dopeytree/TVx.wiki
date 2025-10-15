@@ -3,7 +3,7 @@
 
 — tap ↑/↓ to skim
 
-## 🏷️ Make Tunarr channel names smarter  
+## 🏷️ smarter Tunarr channel names  
 
 - Strips filler words, adds icons
 - Pulp Fiction Movies → Pulp Fiction 🎬
