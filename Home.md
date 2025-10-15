@@ -19,3 +19,6 @@ Welcome to the TVx wiki!
 ## Full TV Guide
 
 <img width="800" height="500" alt="Screenshot 2025-10-15 at 12 40 34 (3)" src="https://github.com/user-attachments/assets/96e346fa-8ae6-4db4-b195-c371fe5b714c" />
+
+## Keyboard Shortcuts
+<img width="398" height="283" alt="Screenshot 2025-10-15 at 12 40 54 (3)" src="https://github.com/user-attachments/assets/e7bb293a-4021-4a12-b7fa-078e8502fb68" />
