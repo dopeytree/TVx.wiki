@@ -23,10 +23,11 @@ Welcome to the TVx wiki!
 ## Keyboard Shortcuts
 <img width="398" height="283" alt="Screenshot 2025-10-15 at 12 40 54 (3)" src="https://github.com/user-attachments/assets/e7bb293a-4021-4a12-b7fa-078e8502fb68" />
 
-## Vintage Filter = On
+## Vintage TV Filter = On
 <img width="900" height="500" alt="Screenshot 2025-10-10 at 00 41 41" src="https://github.com/user-attachments/assets/8bbd0cec-645f-4789-bb4b-268ef1f0a329" />
 
-
-
-## Vintage Filter = OFF
+## Vintage TV Filter = OFF
 <img width="900" height="500" alt="Screenshot 2025-10-10 at 00 41 36" src="https://github.com/user-attachments/assets/94cd0844-ce80-4ef4-abc5-55c6ae687b8e" />
+
+## VHS Buffering Video
+<img width="629" height="374" alt="Screenshot 2025-10-15 at 13 06 18 (3) copy" src="https://github.com/user-attachments/assets/6cc65d37-008c-4bfb-8417-de53738b9e91" />
