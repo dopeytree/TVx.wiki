@@ -1,7 +1,7 @@
 Welcome to the TVx wiki!
 
 - The app runs complete in a web-browser. 
-- Your personal stream urls are set up else where in the docker files.
+- Your `personal stream` urls are set up else where in the docker files.
 - It has `3x 'views'` which are cycled by clicking on the video player. 
 - When a stream loads, disks are spun up, a `vintage VHS video` will play as a `loading screen`.
 - `UP / Down` keys to quickly flick through channels.
